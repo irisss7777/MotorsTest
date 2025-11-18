@@ -1,0 +1,23 @@
+{
+    "name": "Application",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "DOTween.Modules",
+        "Contracts",
+        "Presentation",
+        "MessagePipe",
+        "Unity.InputSystem",
+        "UniRx",
+        "Domain"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

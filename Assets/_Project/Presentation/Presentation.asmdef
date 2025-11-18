@@ -1,0 +1,20 @@
+{
+    "name": "Presentation",
+    "rootNamespace": "",
+    "references": [
+        "GUID:7ab68d66baf2790489900a8cd7231418",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:ea3668f6513276e489f61b8bbec2a689",
+        "GUID:08b38f39e2d9e594389b7a4cf4c2c338",
+        "GUID:029c1c1b674aaae47a6841a0b89ad80e"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
